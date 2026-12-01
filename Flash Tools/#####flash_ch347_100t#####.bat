@@ -1,4 +1,4 @@
-openocd -f flash_ch347_stark100t.cfg
+openocd -f flash_ch347_100t.cfg
 
 @echo off
 set "targetFile=%~dp0pcileech_enigma_x1_top.bin"
